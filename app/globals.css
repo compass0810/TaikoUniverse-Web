@@ -92,3 +92,28 @@ tr.click:hover td { background: var(--panel-hi); }
 .sub-row td { background: #15113f; }
 select { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font: inherit; }
 .note { color: var(--sub); font-size: .8rem; margin-top: 10px; }
+
+/* kanidan 作成ツール */
+.maker { max-width: 760px; }
+.lead { color: var(--sub); margin: 0 0 20px; }
+.drop { border: 2px dashed var(--line); border-radius: 18px; padding: 32px 16px; text-align: center; background: rgba(27, 22, 80, .6); }
+.drop.over { border-color: var(--blue); background: var(--panel-hi); }
+.drop p { margin: 0 0 16px; font: 800 1.1rem var(--display); }
+.picks { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+.pick { position: relative; display: inline-block; background: var(--panel-hi); border: 1px solid var(--line); border-radius: 999px; padding: 6px 16px; cursor: pointer; }
+.pick:hover { filter: brightness(1.15); }
+.pick:focus-within { outline: 2px solid var(--blue); outline-offset: 2px; }
+.pick input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
+.danlist { list-style: none; padding: 0; margin: 12px 0 24px; display: grid; gap: 10px; }
+.row { display: flex; align-items: center; gap: 8px; }
+.name { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+button:disabled { opacity: .45; cursor: default; filter: none; }
+.issue { margin: 8px 0 0; font-size: .85rem; overflow-wrap: anywhere; }
+.issue.ng, .problem { color: var(--ng); white-space: pre-line; }
+.issue.warn { color: var(--warn); }
+.fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-bottom: 12px; }
+.fields label { display: grid; gap: 4px; font-size: .9rem; color: var(--sub); }
+.fields input { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font: inherit; }
+button.big { font-size: 1.05rem; padding: 10px 26px; margin-top: 8px; }
+.done { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.done .note { margin: 0; }

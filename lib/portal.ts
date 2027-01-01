@@ -27,7 +27,7 @@ export const SECTIONS: PortalSection[] = [
   {
     title: "ツール",
     items: [
-      { title: "kanidan 作成ツール", description: "段位をまとめて1つの .kanidan ファイルにする" },
+      { title: "kanidan 作成ツール", description: "段位をまとめて1つの .kanidan ファイルにする", href: "/kanidan" },
     ],
   },
 ];
